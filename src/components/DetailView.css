@@ -1,0 +1,163 @@
+.detail-view {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.nav-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2.5rem;
+  gap: 1rem;
+}
+
+.nav-btns button {
+  padding: 0.9rem 2rem;
+  background: linear-gradient(135deg, #dc0a2d 0%, #c7081f 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(220, 10, 45, 0.3);
+}
+
+.nav-btns button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #b8082a 0%, #a00719 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(220, 10, 45, 0.4);
+}
+
+.nav-btns button:disabled {
+  background: linear-gradient(135deg, #ccc 0%, #aaa 100%);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.content img {
+  width: 100%;
+  max-width: 300px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.info h1 {
+  font-size: 2.5rem;
+  text-transform: capitalize;
+  margin-bottom: 0.5rem;
+  color: #333;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.info > p {
+  color: #666;
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.section {
+  margin-bottom: 2rem;
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 15px;
+}
+
+.section h3 {
+  color: #dc0a2d;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  border-bottom: 3px solid #dc0a2d;
+  padding-bottom: 0.5rem;
+}
+
+.section p {
+  font-size: 1.1rem;
+  color: #333;
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+.section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.section li {
+  text-transform: capitalize;
+  padding: 0.5rem 0;
+  font-size: 1.1rem;
+  color: #555;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.section li:last-child {
+  border-bottom: none;
+}
+
+.types {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.type {
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  color: white !important;
+  font-weight: 700;
+  text-transform: capitalize;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.type.fire { background: linear-gradient(135deg, #F08030 0%, #e6692e 100%); }
+.type.water { background: linear-gradient(135deg, #6890F0 0%, #4d7dd4 100%); }
+.type.grass { background: linear-gradient(135deg, #78C850 0%, #5ca837 100%); }
+.type.electric { background: linear-gradient(135deg, #F8D030 0%, #e0b720 100%); color: #333; }
+.type.normal { background: linear-gradient(135deg, #A8A878 0%, #8a8a5c 100%); }
+.type.poison { background: linear-gradient(135deg, #A040A0 0%, #803080 100%); }
+.type.ground { background: linear-gradient(135deg, #E0C068 0%, #c9a74a 100%); }
+.type.fairy { background: linear-gradient(135deg, #EE99AC 0%, #e67a91 100%); }
+.type.fighting { background: linear-gradient(135deg, #C03028 0%, #9d2520 100%); }
+.type.psychic { background: linear-gradient(135deg, #F85888 0%, #e6396e 100%); }
+.type.rock { background: linear-gradient(135deg, #B8A038 0%, #9d8730 100%); }
+.type.bug { background: linear-gradient(135deg, #A8B820 0%, #8d9e1a 100%); }
+.type.ghost { background: linear-gradient(135deg, #705898 0%, #584278 100%); }
+.type.steel { background: linear-gradient(135deg, #B8B8D0 0%, #9999b3 100%); }
+.type.ice { background: linear-gradient(135deg, #98D8D8 0%, #77c1c1 100%); }
+.type.dragon { background: linear-gradient(135deg, #7038F8 0%, #5a2ad4 100%); }
+.type.dark { background: linear-gradient(135deg, #705848 0%, #5a4638 100%); }
+.type.flying { background: linear-gradient(135deg, #A890F0 0%, #8973d4 100%); }
+
+@media (max-width: 968px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .content img {
+    margin: 0 auto;
+  }
+
+  .info h1 {
+    text-align: center;
+  }
+
+  .info > p {
+    text-align: center;
+  }
+}
